@@ -1,5 +1,9 @@
 # ButterKnifeExample
 
+In every Android application, you have to use the findViewById() method for each view in the layout that you want to use in your application's code. But as applications' designs get more complex layouts, the call to this method becomes repetitive and this is where the Butter Knife library comes in.
+
+The Butter Knife library, developer and maintained by Jake Wharton (Square Inc.), has annotations that help developers to instantiate the views from our activity or fragment. It also has annotations to handle events like onClick(), onLongClick(), etc.
+
 # How To Configure Butter Knife
 
   Open build.gradle at project level and add the following dependency
